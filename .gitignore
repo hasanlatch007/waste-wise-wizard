@@ -1,0 +1,26 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+*.log
+
+# Python
+dist/
+build/
+*.egg-info/
+
+# Model / generated files
+*.h5
+*.keras
+*.tflite
+
+# Temporary uploads
+uploads/
+temp/
+resources/complete_dataset/
+resources/complete_dataset/
+resources/backup_data/
